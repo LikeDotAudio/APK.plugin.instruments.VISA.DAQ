@@ -89,3 +89,22 @@ The panels and tables come from the BIM part (ROAD-3565). `generate_panels.py --
 - SCPI-99: header paths, short forms and the `;` path rule (`_komand/scpi_paths.py`).
 - IEEE 488.2: common commands such as `*IDN?`; `*IDN?` goes last in a stacked message.
 - VISA resource strings for LAN, GPIB, USB and serial.
+
+## Model folders
+
+A model is a folder that holds `<Model>.gui`. This family has 4. Every folder has `<Model>.gui` and `<Model>.api.json`; the table lists the other files.
+
+No folder here has any other file.
+
+## Panel field contract
+
+Keys and values that the files in `gui/` carry, with the line of the first use in that file. The reader column names one place in the code that uses the key.
+
+### `gui/DAQ.json` (235 lines)
+
+- Widget `type`: `OcaBin` :3, `OcaBlock` :22, `_SmartLight` :150, `_TextInput` :37.
+- Placeholders: `${model}` :15.
+
+## Audit coverage
+
+Read (2026-12-24): `thing.json`, this page, and the parent library's Python tools, Rust crate and schemas. The 0 command table(s), the files in `gui/` and the `.scpi.json` files were analysed by script (keys, counts, values, line numbers), not read line by line; samples were read by eye. `<Model>.gui` and `api.json` files: counts and keys by script, a sample read. Not read: `README.md` (generated), `commands_tree.md`, most `SOURCES.md`, `.dxf` drawings and any spreadsheet.
