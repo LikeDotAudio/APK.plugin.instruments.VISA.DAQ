@@ -11,7 +11,7 @@ This repository describes 4 data acquisition and switch units for the APK.audio 
 - You need a running APK.audio system with the VISA plugin.
 - The data acquisition unit must be reachable over LAN, GPIB, USB or serial.
 - Command tables in this family: none.
-- Without a table, the panel is read-only.
+- Without a table, the panel only shows data.
 
 ## Install and start
 
@@ -35,9 +35,9 @@ The node image and the OS API image hold a copy of the library. A change shows o
 
 The panel shows ten read-only fields. It does not show scan channels or readings.
 
-![The 34970A panel template, drawn by the Touch Panel runner from its BIM part. No unit is connected.](../%F0%9F%93%B8Shots/panel-34970A.png)
+![The 34970A panel template, drawn by the Touch Panel runner from its BIM part. The picture has no connected unit.](../%F0%9F%93%B8Shots/panel-34970A.png)
 
-*The 34970A panel template, drawn by the Touch Panel runner from its BIM part. No unit is connected.*
+*The 34970A panel template, drawn by the Touch Panel runner from its BIM part. The picture has no connected unit.*
 
 The red NO BUS mark and the TEMPLATE mark show that the page sends nothing.
 
